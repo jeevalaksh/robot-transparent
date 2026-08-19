@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['cup']
+
+roboflow:
+  workspace: mahe-pope4
+  project: transparent-xjfon
+  version: 7
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/mahe-pope4/transparent-xjfon/dataset/7
